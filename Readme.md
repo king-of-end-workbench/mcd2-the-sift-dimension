@@ -1,13 +1,10 @@
-# MCD2: The Sift Dimension
+# MCD2: The Sift Dimension — 1.21.1
 
-Мод для Minecraft.
+Мод для Minecraft, версия 1.21.1.
 
-## Версии
+## Путь к проекту
 
-Проект ведётся в двух версиях, каждая в своей ветке:
-
-- ветка `1.21.1` — актуальная версия
-- ветка `1.20.1` — версия под 1.20.1
+`C:\Users\karim\MCreatorWorkspaces\mcd2_the_sift_dimension`
 
 ## Статус
 

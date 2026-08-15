@@ -1,11 +1,13 @@
 # MCD2: The Sift Dimension
 
-Мод для Minecraft, сделанный в MCreator по мотивам Minecraft Dungeons.
+Мод для Minecraft.
 
-## Пути к проекту MCreator
+## Версии
 
-- MCreator 1.21.1: `C:\Users\karim\MCreatorWorkspaces\mcd2_the_sift_dimension`
-- MCreator 1.20.1: `C:\Users\karim\MCreatorWorkspaces\mcd2_the_rift_dimension`
+Проект ведётся в двух версиях, каждая в своей ветке:
+
+- ветка `1.21.1` — актуальная версия
+- ветка `1.20.1` — версия под 1.20.1
 
 ## Статус
 
